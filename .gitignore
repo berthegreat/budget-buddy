@@ -1,0 +1,7 @@
+# Data: holds accounts, password hashes and SMTP passwords. Never commit it.
+*.db
+*.db-journal
+__pycache__/
+*.pyc
+.venv/
+.streamlit/secrets.toml
